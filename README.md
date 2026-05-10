@@ -1,25 +1,42 @@
-# Python Conditional Statements Programs
+# Python Conditional Statements & Login System
 
-## Overview
-This repository contains beginner-level Python programs based on conditional statements using `if`, `elif`, and `else`.
+This repository contains beginner-friendly Python programs using if-elif-else conditional statements. These examples help in understanding decision-making logic in Python.
 
-## Programs Included
+## 📌 Programs Included
 
-### 1. Age Eligibility Checker
-This program checks whether a person is eligible to vote and drive based on their age.
+### 1️⃣ Age Category Checker
+This program takes the user's age as input and classifies the person as:
 
-### 2. Traffic Light System
-This program simulates a traffic light system using conditional statements.
+- Child
+- Teenager
+- Adult
 
-## Concepts Used
-- if statement
-- elif statement
-- else statement
-- User input
-- Conditional logic
+### 2️⃣ Simple Login System
+This program checks:
 
-## Technologies Used
+- Username validation
+- Password validation
+- Login success or failure
+
+It demonstrates the use of:
+- if
+- elif
+- else
+- Logical operators (and)
+
+---
+
+## 💻 Technologies Used
+
 - Python
 
-## Purpose
-This project is created for practicing Python basics and understanding decision-making statements in programming.
+---
+
+## 🚀 How to Run
+
+1. Install Python on your system
+2. Clone this repository
+3. Run the Python file
+
+```bash
+python filename.py

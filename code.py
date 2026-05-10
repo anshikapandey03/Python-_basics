@@ -1,23 +1,22 @@
-# Conditional Statements - Example 1
+# Example 3
 age = int(input("enter age: "))
 
-if age >= 18:          
-    print("you can vote")
-    print("you can drive")
+if age < 13:
+    print("child")
+elif (age >= 13 and age < 18):
+    print("teenager")
 else:
-    print("you can't vote")
-    print("you can't drive")
+    print("adult")
 
 
 
-# Example 2 - Traffic Light
-color = input("enter color: ")
+# Example 4 - Login System
+username = input("enter username: ")
+password = input("enter password: ")
 
-if color == "red":
-    print("Stop")
-elif color == "yellow":
-    print("Look")
-elif color == "green":
-    print("Go")
+if (username == "admin" and password == "pass"):
+    print("login successful!")
+elif username != "admin":
+    print("wrong username, try again.")
 else:
-    print("wrong color")
+    print("wrong password, try again.")
